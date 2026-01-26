@@ -4,4 +4,3 @@ New file git102
 
  +add 1 new line to test merge
 
- add more line
